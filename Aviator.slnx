@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Aviator.Application/Aviator.Application.csproj" />
+  <Project Path="Aviator.Domain/Aviator.Domain.csproj" />
+  <Project Path="Aviator.Infrastructure/Aviator.Infrastructure.csproj" />
+  <Project Path="Aviator.WebApi/Aviator.WebApi.csproj" />
+</Solution>
