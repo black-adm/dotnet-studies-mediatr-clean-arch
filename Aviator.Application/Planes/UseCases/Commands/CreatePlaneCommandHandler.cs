@@ -1,11 +1,13 @@
-﻿using Aviator.Application.Common.Abstractions;
+﻿using MediatR;
 
 namespace Aviator.Application.Planes.UseCases.Commands;
 
 public sealed class CreatePlaneCommandHandler :
-    IHandler<CreatePlaneCommand, CreatePlaneResponse>
+    IRequestHandler<CreatePlaneCommand, CreatePlaneResponse>
 {
-    public async Task<CreatePlaneResponse> HandleAsync(CreatePlaneCommand command)
+    public async Task<CreatePlaneResponse> Handle(
+        CreatePlaneCommand command,
+        CancellationToken cancellationToken = default)
     {
         await Task.Delay(10);
         return new CreatePlaneResponse("Plane created.");

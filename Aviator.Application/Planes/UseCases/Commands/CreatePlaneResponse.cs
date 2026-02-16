@@ -1,5 +1,5 @@
-﻿using Aviator.Application.Common.Abstractions;
+﻿using MediatR;
 
 namespace Aviator.Application.Planes.UseCases.Commands;
 
-public record CreatePlaneResponse(string Message) : IResponse;
+public readonly record struct CreatePlaneResponse(string Message) : IRequest;

@@ -1,5 +1,6 @@
-﻿using Aviator.Application.Common.Abstractions;
+﻿using MediatR;
 
 namespace Aviator.Application.Planes.UseCases.Commands;
 
-public record CreatePlaneCommand(string Name) : ICommand;
+public readonly record struct CreatePlaneCommand(string Name)
+    : IRequest<CreatePlaneResponse>;
